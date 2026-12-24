@@ -1,0 +1,24 @@
+# Clearwater Kidney Care – Interactive 3D Kidney & Nephrology Explorer
+
+> Patient-friendly interactive 3D anatomy and condition guide from Clearwater Kidney Care in Bengaluru, India. Medically reviewed by Dr. Ananya Rao, MD, DM (Nephrology), Senior Consultant Nephrologist & Transplant Physician (KMC Reg. #98421).
+
+## Clinic Information
+- Hospital: Clearwater Kidney Care
+- Lead Physician: Dr. Ananya Rao, MD, DM (Nephrology) — KMC Reg. #98421
+- Address: 100 Feet Road, Indiranagar, Bengaluru, KA 560038
+- Phone: +91 80 4512 8890
+- Hours: Mon–Sat 9:00 AM – 7:00 PM · Sun 10:00 AM – 1:00 PM
+
+## Interactive 3D Modules (9 Kidney States)
+- Healthy Kidney Anatomy (From ₹800 OPD consult): Outer capsule, cortex, medulla pyramids, renal pelvis, ureter, renal artery, and renal vein.
+- Chronic Kidney Disease / CKD (From ₹1,200 screening): Progressive shrinkage, pale/scarred cortex, dimmed blood flow, and dialysis support loop.
+- Kidney Stones / Nephrolithiasis (From ₹1,500 evaluation): Tiny crystals → growing pelvic cluster → ureter blockage → gentle laser dusting.
+- Kidney Infection / Pyelonephritis (From ₹1,000 consult): Reddish inflamed cortex patches and highlighted ascending ureter pathway.
+- Polycystic Kidney Disease / PKD (From ₹2,000 scan & consult): Translucent fluid-filled cysts gradually enlarging the kidney.
+- Glomerulonephritis (From ₹1,200 lab review): Swollen/inflamed cortex-medulla filtration boundary with subtle amber glow.
+- Acute Kidney Injury / AKI (From ₹1,800 urgent review): Sudden darkened and reduced arterial & venous blood flow pulse.
+- Renal Cell Carcinoma / Kidney Tumor (From ₹3,500 oncology review): Distinct lobulated vascular mass (`tumor_mass`) on the upper pole.
+- UPJ Obstruction / Hydronephrosis (From ₹2,200 urology review): Pinched pelvis-to-ureter junction with visibly swollen pelvis and calyces.
+
+## Key Patient Note
+All fees shown are upfront starting estimates in Indian Rupees (₹) before insurance or cashless TPA approval. Content is educational and does not replace an in-person medical evaluation.

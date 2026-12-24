@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --canvas-bg: #edf3fa;
+  --panel-bg: #ffffff;
+  --panel-elevated: #f4f8fc;
+  --border-subtle: rgba(15, 33, 56, 0.12);
+  --text-primary: #0f2138;
+  --text-secondary: #475b75;
+  --accent: #0284c7;
+  --accent-strong: #0369a1;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--canvas-bg);
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--canvas-bg);
+  background-image: radial-gradient(circle at 50% 24%, #ffffff 0%, #eaf2fb 46%, #dde8f4 100%);
+  color: var(--text-primary);
+  overflow-x: clip;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth focus visibility across keyboard navigation */
+:focus-visible {
+  outline: 2px solid #0284c7;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Accessible FAQ details marker cleanup */
+details summary::-webkit-details-marker {
+  display: none;
+}

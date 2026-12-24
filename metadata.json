@@ -1,0 +1,6 @@
+{
+  "name": "Clearwater Kidney Care – 3D Explorer",
+  "description": "Explore healthy kidney anatomy, stone stages, CKD care, and laser treatment in interactive 3D with Dr. Hannah Patel, MD in Austin, TX. Book a visit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
